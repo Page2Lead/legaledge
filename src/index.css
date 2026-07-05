@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+.form-progress {
+  @apply relative h-1 bg-slate-200 rounded-full overflow-hidden;
+}
+
+.form-progress-bar {
+  @apply h-full bg-gradient-to-r from-purple-600 to-purple-500 transition-all duration-300;
+}
